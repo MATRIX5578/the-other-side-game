@@ -9,6 +9,8 @@
 كل شي في مكانه. تقريبًا.
 
 [![تحميل للويندوز](https://img.shields.io/badge/تحميل-ويندوز-C9A46A?style=for-the-badge&logo=windows&logoColor=black)](https://github.com/MATRIX5578/the-other-side-game/releases/latest/download/The-Other-Side-Setup.exe)
+&nbsp;
+[![تحميل للماك](https://img.shields.io/badge/تحميل-ماك-1f2430?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/MATRIX5578/the-other-side-game/releases/latest/download/The-Other-Side-Mac.dmg)
 
 <img src="images/menu.jpg" width="100%" alt="الجهة الأخرى">
 
@@ -37,6 +39,17 @@
 1. اضغط زر **تحميل** فوق.
 2. شغّل الملف، وتنفتح اللعبة مباشرة.
 3. إذا طلع تنبيه Windows SmartScreen، اختر «More info» ثم «Run anyway».
+
+**على الماك:**
+1. حمّل **The-Other-Side-Mac.dmg** وافتحه، واسحب اللعبة لمجلد **Applications**.
+2. أول مرة: كليك يمين على اللعبة واختر **فتح (Open)**، ثم **فتح** مرة ثانية.
+3. إذا طلع إن التطبيق «تالف» أو ما يقدر ينفتح، افتح **Terminal** والصق هذا السطر:
+
+```
+xattr -cr "/Applications/The Other Side.app"
+```
+
+التحديثات على الماك: اللعبة تنبهك إذا فيه إصدار جديد وتفتح لك صفحة التحميل.
 
 **التحكم:** ‎W A S D‎ للمشي · ‎Shift‎ للركض · الفأرة للنظر · ‎E‎ للتفاعل · ‎F‎ الكشاف · ‎Esc‎ للإيقاف · ‎F11‎ ملء الشاشة
 
